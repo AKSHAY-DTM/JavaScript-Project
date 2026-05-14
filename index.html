@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LensLab | Image Search</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="LensLab home">
+          <span class="brand-mark">L</span>
+          <span>LensLab</span>
+        </a>
+        <div class="nav-actions">
+          <a href="#results-title">Explore</a>
+          <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">
+            Unsplash
+          </a>
+        </div>
+      </nav>
+
+      <section class="hero-content" aria-labelledby="page-title">
+        <p class="eyebrow">Professional image discovery</p>
+        <h1 id="page-title">Find sharp visuals for every idea.</h1>
+        <p class="hero-copy">
+          Search curated photography, preview useful details, and keep exploring
+          without losing your flow.
+        </p>
+
+        <form class="search-panel" autocomplete="off">
+          <label class="sr-only" for="search-input">Search for images</label>
+          <div class="search-field">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input
+              type="text"
+              id="search-input"
+              placeholder="Search nature, cars, architecture..."
+              required
+            />
+          </div>
+          <button id="search-button" type="submit">Search</button>
+        </form>
+
+        <div class="quick-searches" aria-label="Popular searches">
+          <button type="button" data-query="Nature">Nature</button>
+          <button type="button" data-query="Technology">Technology</button>
+          <button type="button" data-query="Travel">Travel</button>
+          <button type="button" data-query="Architecture">Architecture</button>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="results-header" aria-live="polite">
+        <div>
+          <p class="section-label">Gallery</p>
+          <h2 id="results-title">Start with a search</h2>
+        </div>
+        <p id="result-count">Fresh images will appear here.</p>
+      </section>
+
+      <div id="status-message" class="status-message" role="status"></div>
+      <section class="search-results" aria-label="Image search results"></section>
+      <button id="show-more-button" type="button">Show more</button>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
